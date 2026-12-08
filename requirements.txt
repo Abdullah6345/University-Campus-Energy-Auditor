@@ -1,0 +1,7 @@
+
+streamlit
+gradio
+requests
+pandas
+numpy
+matplotlib
